@@ -1,9 +1,9 @@
 import os
 
 SENTENCE = (
-    "The best meal I ever had was my grandmother's miso soup on the morning "
-    "of my first day of school, steam fogging the window while she pretended "
-    "not to cry into her apron."
+    "The best meal I ever had was my grandmother's miso soup on my first "
+    "morning of school, a little too salty that day, because her tears kept "
+    "slipping in while she pretended to watch the steam."
 )
 
 
